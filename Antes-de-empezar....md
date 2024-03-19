@@ -1,6 +1,6 @@
-Para realizar tanto consultas `GET` o `POST` es necesario mandar en los **headers** la **key** de `Authorization` con el **value** `Token TokenPropocionadoPorMonitor`
+# Ten en cuenta que...
 
-***
+Para realizar  `GET` o `POST` es necesario mandar en los **headers** la **key** de `Authorization` con el **value** `Token TokenPropocionadoPorMonitor`
 
 ```
 {
@@ -8,8 +8,7 @@ Para realizar tanto consultas `GET` o `POST` es necesario mandar en los **header
   "Content-Type": "application/json"
 }
 ```
-***
 
-## Token
 
+## ¿Dónde puedo encontrar el Token?
 El token es único por servicio proporcionado por Monitor, y deberá de ser único por entidad o empresa
